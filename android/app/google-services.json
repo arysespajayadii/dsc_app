@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "210824370913",
+    "project_id": "digital-stunting-care",
+    "storage_bucket": "digital-stunting-care.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210824370913:android:cd02267f2120a0728c75a0",
+        "android_client_info": {
+          "package_name": "com.example.dsc_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHSGB0rFmhilgyCGaZjv-K942-V3Yrhk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
